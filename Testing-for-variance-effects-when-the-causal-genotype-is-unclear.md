@@ -14,4 +14,8 @@ The idea is to keep notes here.
         * Test if the two distributions differ as a whole (KS test, anderson-darling, etc)
         * Test if mixing percentages differ significantly
         * Test if the distance between modes differs (delta-delta)
+20220223
 
+* Module 1 is coming along,we are going to drop tests/functionality to describe bimodality and only look at detecting bimodality. User will be able to select either mixture of Gaussians, or beta distribution. This way we avoid accidentally showing Mclust is best for everything.
+
+* Module 2 will be focused on variance and distributional differences.  
