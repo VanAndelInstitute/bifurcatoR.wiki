@@ -1,1 +1,3 @@
-Welcome to the bifurcatoR wiki!
+Welcome to the bifurcatoR wiki! Here you will find the expanded methods section for the functions utilized in the bifurcatoR Shiny app (*insert server link*).  
+
+* 
