@@ -13,7 +13,7 @@ This function is the workhorse for Module II of the Shiny app, which aims to est
 * _nsim:_ the number of simulated samples of size n to be drawn. The higher this number, the more accurate the the power calculation, but the longer run time.
 * _dist:_ the distribution the simulated data is to be sample from.  Currently the options are Gaussian and beta (soon Weibull). 
    * If dist == 'beta', the expected parameter list should contain the two shape parameters s1 and s2, where s1 = α and s2 = β
-      * A useful feature of the beta distribution, if both α and β are less than 1, the distribution is bimodal
-      * When dist = beta, the null distribution used to estimate the false positive rate comes from beta(α = 2, β = 2)
+      * A useful feature of the beta distribution: if both α and β are less than 1, the distribution is bimodal
+      * The null distribution used to estimate the false positive rate comes from beta(α = 2, β = 2)
    * if dist == 'norm', the expected parameter list should contain: 
        * __
