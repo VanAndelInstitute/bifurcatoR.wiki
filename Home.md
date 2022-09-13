@@ -12,4 +12,4 @@ This function is the workhorse for Module II of the Shiny app, which aims to est
 * _alpha:_ the desired significance level/ type-I error rate. Note that any multiple testing corrections must be performed outside of this function
 * _nsim:_ the number of simulated samples of size n to be drawn. The higher this number, the more accurate the the power calculation, but the longer run time.
 * _dist:_ the distribution the simulated data is to be sample from.  Currently the options are Gaussian and beta (soon Weibull). 
-** If dist = beta, the expected parameter list c(), should contain the two shape parameters. A useful  
+** If dist = beta, the expected parameter list should contain the two shape parameters ((U+1D6C2))
