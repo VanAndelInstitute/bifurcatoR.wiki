@@ -7,4 +7,9 @@ Deprecated.
 
 ## est_pow
 
-This function is the workhorse for Module II of the Shiny app. The inputs are, in order: n,alpha,nsim,dist,params,tests. _n_  is the total sample size to sampled from the parent distribution.
+This function is the workhorse for Module II of the Shiny app, which aims to estimate the power and false positive rate of detecting significant evidence against unimodality in a sample of size n. The inputs are, in order: n,alpha,nsim,dist,params,tests. 
+* _n:_ the total sample size to sampled from the parent distribution
+* _alpha:_ the desired significance level/ type-I error rate. Note that any multiple testing corrections must be performed outside of this function
+* _nsim:_ the number of simulated samples of size n to be drawn. The higher this number, the more accurate the the power calculation, but the longer run time.
+* _dist:_ the distribution the simulated data is to be sample from.  Currently the options are Gaussian and beta (soon Weibull). 
+** If dist = beta, the expected parameter list c(), should contain the two shape parameters. A useful  
