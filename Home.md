@@ -1,4 +1,4 @@
-Welcome to the bifurcatoR wiki! Here you will find the expanded methods section for the functions utilized in the bifurcatoR Shiny app ([*insert server link*](https://vai-bbc.shinyapps.io/Shiny_BifurcatoR)).  
+Welcome to the bifurcatoR wiki! Here you will find the expanded methods section for the functions utilized in the bifurcatoR Shiny app (https://vai-bbc.shinyapps.io/Shiny_BifurcatoR).  
 
 # Function
 ## Calc Power
